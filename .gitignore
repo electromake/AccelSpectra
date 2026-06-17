@@ -1,0 +1,9 @@
+.agents
+.codex
+*.AppImage
+*.o
+AppDir
+build-appimage/
+build-asan/
+build/
+linuxdeploy.log

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=AccelSpectra
+Exec=accel_spectra
+Icon=accel_spectra
+Categories=Science;Education;
+Terminal=false
