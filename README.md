@@ -1,5 +1,5 @@
 # AccelSpectra
-*AccelSpectra** is a real-time USB accelerometer spectrum analyzer. It reads tri-axis accelerometer samples from a serial device, processes the X/Y/Z vibration data with FFTW, and displays a live frequency spectrum in a Qt 6 desktop interface.
+**AccelSpectra** is a real-time [Three axes USB Accelerometer](https://electromake.pl/product/three-axes-usb-accelerometer-sensor/) spectrum analyzer. It reads tri-axis accelerometer samples from a serial device, processes the X/Y/Z vibration data with FFTW, and displays a live frequency spectrum in a Qt 6 desktop interface.
 
 Use AccelSpectra for accelerometer FFT analysis, vibration measurement, motion sensor diagnostics, resonance checks, and embedded sensor development workflows where raw serial accelerometer data needs to become an interactive spectrum plot quickly.
 
